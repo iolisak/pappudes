@@ -1,0 +1,15 @@
+nav {
+  background-color: oklab(93.858% -0.02632 0.12553) !important;
+}
+
+nav a {
+  font-size: 22px !important;
+}
+
+nav img {
+  border-radius: 20px;
+}
+
+body {
+  margin: 0 10px !important;
+}

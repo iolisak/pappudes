@@ -1,0 +1,9 @@
+.btn-group .btn {
+  background-color: #dfc578;
+  border: none;
+}
+
+.btn-group .btn:focus {
+  background-color: #ccae51;
+  border: none;
+}
